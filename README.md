@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" width="100%" alt="Irfan Ahmed Junejo"/>
+</p>
 <h1 align="center">Hi 👋, I'm Irfan Junejo</h1>
 
 <h3 align="center">Computer Science Student | Aspiring Cybersecurity Professional</h3>
