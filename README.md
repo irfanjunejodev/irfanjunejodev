@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Irfan Ahmed Junejo</h1>
+<h1 align="center">Hi 👋, I'm Irfan Junejo</h1>
 
 <h3 align="center">Computer Science Student | Aspiring Cybersecurity Professional</h3>
 
